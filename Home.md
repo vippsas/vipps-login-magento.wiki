@@ -16,7 +16,7 @@ Vipps, and you are logged in.
 
 Please follow the instructions in [Installation](Installation)
 
-# Magento
+## Magento
 
 Magento is an open-source e-commerce platform written in PHP: https://magento.com
 
@@ -24,7 +24,7 @@ For Magento support, please see the Magento Help Center: https://support.magento
 
 Magento Inc is an Adobe company: https://magento.com/about
 
-# Vipps contact information
+## Vipps contact information
 
 Please follow this [instruction](https://github.com/vippsas/vipps-developers/blob/master/contact.md) to contact us.
 
