@@ -14,7 +14,7 @@ Vipps, and you are logged in.
 
 ## Installation and Configuration
 
-Please follow the instructions in [INSTALL.md](INSTALL.md)
+Please follow the instructions in [Installation](Installation)
 
 # Magento
 
