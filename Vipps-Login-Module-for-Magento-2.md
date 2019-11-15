@@ -1,5 +1,3 @@
-# Vipps Login Module for Magento 2
-
 ## About Vipps Login for Magento 2
 
 Sign in with Vipps is the easiest way to sign in and create an account. 
