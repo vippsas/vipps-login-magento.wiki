@@ -1,5 +1,7 @@
 ## About Vipps Login for Magento 2
 
+💥 Please use the plugin pages on [https://developer.vippsmobilepay.com](https://developer.vippsmobilepay.com/docs/plugins-ext/login-magento/). 💥
+
 Sign in with Vipps is the easiest way to sign in and create an account. 
 
 No need to worry about usernames and passwords. All you need to sign in is your phone number. 
